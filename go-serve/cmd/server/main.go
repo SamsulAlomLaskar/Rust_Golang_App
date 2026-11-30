@@ -11,6 +11,6 @@ func main() {
 	mux := http.NewServeMux()
 	mux.HandleFunc("/serve", handlers.Serve)
 
-	log.Printf("go-serve listening on %s", config.Address)
-	log.Fatal(http.ListenAndServe(config.Address, mux))
+	log.Printf("go-serve listening on %s", config.PORT)
+	log.Fatal(http.ListenAndServe(config.PORT, mux))
 }

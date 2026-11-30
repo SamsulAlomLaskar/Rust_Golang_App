@@ -1,0 +1,10 @@
+# Rust
+rust-fetch/target/
+
+# Go
+go-serve/*.exe
+go-serve/server
+
+data/posts.json
+
+.vscode/
